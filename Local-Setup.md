@@ -2,6 +2,7 @@ Notes about the Repo:
 It is a NodeJS Application using MongoDB. This means your development team will need to have NodeJS and MongoDB installed to view the code in a browser.  
 
 I run Macs at home so basic set up (Note: I use Homebrew)  
+
      brew install node  
      brew install mongodb  
      mkdir -p /data/db  
